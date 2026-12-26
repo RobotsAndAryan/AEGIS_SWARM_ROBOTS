@@ -1,0 +1,37 @@
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:5:1:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K/[m[K’ token
+    5 | [01;31m[K/[m[K same libs as before except chrono since we dont need it
+      | [01;31m[K^[m[K
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:18:13:[m[K [01;31m[Kerror: [m[K‘[01m[KSubscriber[m[K’ in namespace ‘[01m[Krclcpp[m[K’ does not name a template type
+   18 |     rclcpp::[01;31m[KSubscriber[m[K<geometry_msgs::msg::TwistStamped>::SharedPtr subscription_;
+      |             [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:[m[K In constructor ‘[01m[KTwistStampedSubscriber::[01;32m[KTwistStampedSubscriber[m[K()[m[K’:
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:12:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubsription_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_subscription_t[m[K’?
+   12 |         [01;31m[Ksubsription_[m[K = this->create_subscription<geometry_msgs::msg::TwistStamped>("cmd_vel",10, std::bind(&TwistStampedSubscriber::topic_callback,this,_1)); // Need to make the subscriber and bind it to this node and also callback function while considering a placeholder fo the incoming message
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+      |         [32m[Krmw_subscription_t[m[K
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:12:153:[m[K [01;31m[Kerror: [m[K‘[01m[K_1[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::placeholders::_1[m[K’?
+   12 |         subsription_ = this->create_subscription<geometry_msgs::msg::TwistStamped>("cmd_vel",10, std::bind(&TwistStampedSubscriber::topic_callback,this,[01;31m[K_1[m[K)); // Need to make the subscriber and bind it to this node and also callback function while considering a placeholder fo the incoming message
+      |                                                                                                                                                         [01;31m[K^~[m[K
+      |                                                                                                                                                         [32m[Kstd::placeholders::_1[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:19[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175[m[K,
+                 from [01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:2[m[K:
+[01m[K/usr/include/c++/13/functional:294:48:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::placeholders::_1[m[K’ declared here
+  294 |     _GLIBCXX_PLACEHOLDER const _Placeholder<1> [01;36m[K_1[m[K;
+      |                                                [01;36m[K^~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:[m[K In member function ‘[01m[Kvoid TwistStampedSubscriber::[01;32m[Ktopic_callback[m[K(geometry_msgs::msg::TwistStamped)[m[K’:
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:89:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst geometry_msgs::msg::TwistStamped[m[K’ {aka ‘[01m[Kconst geometry_msgs::msg::TwistStamped_<std::allocator<void> >[m[K’}
+   16 |         RCLCPP_INFO(this->get_logger(), "Frame: %s |Linear x: %.2f |Angular z: %.2f",msg[01;31m[K->[m[Kheader.frame_id, msg->twist.linear.x,msg->twist.angular.z);
+      |                                                                                         [01;31m[K^~[m[K
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:111:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst geometry_msgs::msg::TwistStamped[m[K’ {aka ‘[01m[Kconst geometry_msgs::msg::TwistStamped_<std::allocator<void> >[m[K’}
+   16 |         RCLCPP_INFO(this->get_logger(), "Frame: %s |Linear x: %.2f |Angular z: %.2f",msg->header.frame_id, msg[01;31m[K->[m[Ktwist.linear.x,msg->twist.angular.z);
+      |                                                                                                               [01;31m[K^~[m[K
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:131:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst geometry_msgs::msg::TwistStamped[m[K’ {aka ‘[01m[Kconst geometry_msgs::msg::TwistStamped_<std::allocator<void> >[m[K’}
+   16 |         RCLCPP_INFO(this->get_logger(), "Frame: %s |Linear x: %.2f |Angular z: %.2f",msg->header.frame_id, msg->twist.linear.x,msg[01;31m[K->[m[Ktwist.angular.z);
+      |                                                                                                                                   [01;31m[K^~[m[K
+gmake[2]: *** [CMakeFiles/sub_node.dir/build.make:76: CMakeFiles/sub_node.dir/src/subscriber.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sub_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

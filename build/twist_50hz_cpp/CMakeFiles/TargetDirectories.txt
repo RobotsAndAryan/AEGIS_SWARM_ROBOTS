@@ -1,0 +1,11 @@
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/uninstall.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/twist_50hz_cpp_uninstall.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/pub_node.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/sub_node.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/test.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/edit_cache.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/rebuild_cache.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/list_install_components.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/install.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/install/local.dir
+/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp/CMakeFiles/install/strip.dir

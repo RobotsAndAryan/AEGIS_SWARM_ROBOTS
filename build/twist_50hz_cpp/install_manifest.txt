@@ -1,0 +1,17 @@
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/twist_50hz_cpp/pub_node
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/twist_50hz_cpp/sub_node
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/package_run_dependencies/twist_50hz_cpp
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/parent_prefix_path/twist_50hz_cpp
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/ament_prefix_path.sh
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/ament_prefix_path.dsv
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/path.sh
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/path.dsv
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.bash
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.sh
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.zsh
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.dsv
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.dsv
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/packages/twist_50hz_cpp
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/cmake/twist_50hz_cppConfig.cmake
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/cmake/twist_50hz_cppConfig-version.cmake
+/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.xml

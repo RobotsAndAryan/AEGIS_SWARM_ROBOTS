@@ -1,0 +1,243 @@
+[0.000000] (-) TimerEvent: {}
+[0.000516] (twist_50hz_cpp) JobQueued: {'identifier': 'twist_50hz_cpp', 'dependencies': OrderedDict()}
+[0.000980] (twist_50hz_cpp) JobStarted: {'identifier': 'twist_50hz_cpp'}
+[0.016196] (twist_50hz_cpp) JobProgress: {'identifier': 'twist_50hz_cpp', 'progress': 'cmake'}
+[0.017409] (twist_50hz_cpp) JobProgress: {'identifier': 'twist_50hz_cpp', 'progress': 'build'}
+[0.018524] (twist_50hz_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp', '--', '-j16', '-l16'], 'cwd': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'aryan-naik', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/aryan-naik', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'OLDPWD': '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp', 'TERM_PROGRAM_VERSION': '1.139.1', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2913', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '3460', 'BUNDLED_DEBUGPY_PATH': '/home/aryan-naik/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '545573', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'aryan-naik', 'JOURNAL_STREAM': '10:29074', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'ROS_SUPER_CLIENT': 'TRUE', 'USERNAME': 'aryan-naik', 'STM32_PRG_PATH': '/home/aryan-naik/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/aryan-naik/.local/bin:/home/aryan-naik/.local/bin:/home/aryan-naik/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/aryan-naik/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/aryan-naik/.local/bin:/home/aryan-naik/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/aryan-naik/.local/bin:/home/aryan-naik/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/thinlinc/bin:/home/aryan-naik/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/aryan-naik-Katana-GF66-11UG:@/tmp/.ICE-unix/3304,unix/aryan-naik-Katana-GF66-11UG:/tmp/.ICE-unix/3304', 'INVOCATION_ID': '75f6886012bb45e2b48fdbbc8f2c0b15', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/aryan-naik/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-426a46cb9262e8f9.txt', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/aryan-naik/.config/Code/User/workspaceStorage/b0768b465e747cb3966ae489ab378aa8/ms-python.python/pythonrc.py', 'RMW_IMPLEMENTATION': 'rmw_fastrtps_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-a4f4907310.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:cf0f847d-0e09-4398-86c8-a16685bd4126', 'ROS_DISCOVERY_SERVER': '127.0.0.1:11811', 'QT_ACCESSIBILITY': '1', 'NO_AT_BRIDGE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'ba6166a4d8c4b4874deea4aaf59ef0ce', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/home/aryan-naik/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.076046] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099520] (-) TimerEvent: {}
+[0.200038] (-) TimerEvent: {}
+[0.300600] (-) TimerEvent: {}
+[0.401181] (-) TimerEvent: {}
+[0.501709] (-) TimerEvent: {}
+[0.602301] (-) TimerEvent: {}
+[0.702874] (-) TimerEvent: {}
+[0.761569] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.803036] (-) TimerEvent: {}
+[0.890383] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.903156] (-) TimerEvent: {}
+[0.925216] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.968707] (twist_50hz_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.003328] (-) TimerEvent: {}
+[1.016875] (twist_50hz_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.103492] (-) TimerEvent: {}
+[1.204064] (-) TimerEvent: {}
+[1.214619] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.219009] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.304208] (-) TimerEvent: {}
+[1.404723] (-) TimerEvent: {}
+[1.411652] (twist_50hz_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.504915] (-) TimerEvent: {}
+[1.605472] (-) TimerEvent: {}
+[1.656365] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[1.705681] (-) TimerEvent: {}
+[1.755860] (twist_50hz_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.805860] (-) TimerEvent: {}
+[1.906721] (-) TimerEvent: {}
+[2.008286] (-) TimerEvent: {}
+[2.109062] (-) TimerEvent: {}
+[2.194159] (twist_50hz_cpp) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.194737] (twist_50hz_cpp) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.195083] (twist_50hz_cpp) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.196335] (twist_50hz_cpp) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.198745] (twist_50hz_cpp) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.199092] (twist_50hz_cpp) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.199995] (twist_50hz_cpp) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.203642] (twist_50hz_cpp) StdoutLine: {'line': b'-- Configuring done (2.1s)\n'}
+[2.209167] (-) TimerEvent: {}
+[2.263568] (twist_50hz_cpp) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.295867] (twist_50hz_cpp) StdoutLine: {'line': b'-- Build files have been written to: /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp\n'}
+[2.309394] (-) TimerEvent: {}
+[2.410249] (-) TimerEvent: {}
+[2.511638] (-) TimerEvent: {}
+[2.532348] (twist_50hz_cpp) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/sub_node.dir/src/subscriber.cpp.o\x1b[0m\n'}
+[2.612100] (-) TimerEvent: {}
+[2.673803] (twist_50hz_cpp) StdoutLine: {'line': b'[ 75%] Built target pub_node\n'}
+[2.712372] (-) TimerEvent: {}
+[2.813675] (-) TimerEvent: {}
+[2.914578] (-) TimerEvent: {}
+[3.015376] (-) TimerEvent: {}
+[3.117509] (-) TimerEvent: {}
+[3.219936] (-) TimerEvent: {}
+[3.329785] (-) TimerEvent: {}
+[3.432115] (-) TimerEvent: {}
+[3.534124] (-) TimerEvent: {}
+[3.635245] (-) TimerEvent: {}
+[3.735967] (-) TimerEvent: {}
+[3.836569] (-) TimerEvent: {}
+[3.937926] (-) TimerEvent: {}
+[4.042590] (-) TimerEvent: {}
+[4.146519] (-) TimerEvent: {}
+[4.250275] (-) TimerEvent: {}
+[4.354923] (-) TimerEvent: {}
+[4.457035] (-) TimerEvent: {}
+[4.558921] (-) TimerEvent: {}
+[4.661284] (-) TimerEvent: {}
+[4.762987] (-) TimerEvent: {}
+[4.864343] (-) TimerEvent: {}
+[4.965446] (-) TimerEvent: {}
+[5.066775] (-) TimerEvent: {}
+[5.168384] (-) TimerEvent: {}
+[5.269355] (-) TimerEvent: {}
+[5.369967] (-) TimerEvent: {}
+[5.470430] (-) TimerEvent: {}
+[5.570995] (-) TimerEvent: {}
+[5.671552] (-) TimerEvent: {}
+[5.772073] (-) TimerEvent: {}
+[5.872624] (-) TimerEvent: {}
+[5.973157] (-) TimerEvent: {}
+[6.073694] (-) TimerEvent: {}
+[6.174209] (-) TimerEvent: {}
+[6.274704] (-) TimerEvent: {}
+[6.375192] (-) TimerEvent: {}
+[6.475650] (-) TimerEvent: {}
+[6.576135] (-) TimerEvent: {}
+[6.676618] (-) TimerEvent: {}
+[6.777303] (-) TimerEvent: {}
+[6.878220] (-) TimerEvent: {}
+[6.979403] (-) TimerEvent: {}
+[7.081455] (-) TimerEvent: {}
+[7.185556] (-) TimerEvent: {}
+[7.289132] (-) TimerEvent: {}
+[7.392219] (-) TimerEvent: {}
+[7.493534] (-) TimerEvent: {}
+[7.594167] (-) TimerEvent: {}
+[7.694789] (-) TimerEvent: {}
+[7.795396] (-) TimerEvent: {}
+[7.895982] (-) TimerEvent: {}
+[7.996873] (-) TimerEvent: {}
+[8.098130] (-) TimerEvent: {}
+[8.199265] (-) TimerEvent: {}
+[8.300543] (-) TimerEvent: {}
+[8.401636] (-) TimerEvent: {}
+[8.502689] (-) TimerEvent: {}
+[8.603712] (-) TimerEvent: {}
+[8.704721] (-) TimerEvent: {}
+[8.805819] (-) TimerEvent: {}
+[8.906801] (-) TimerEvent: {}
+[9.007741] (-) TimerEvent: {}
+[9.108563] (-) TimerEvent: {}
+[9.209779] (-) TimerEvent: {}
+[9.311482] (-) TimerEvent: {}
+[9.413321] (-) TimerEvent: {}
+[9.515621] (-) TimerEvent: {}
+[9.617933] (-) TimerEvent: {}
+[9.719778] (-) TimerEvent: {}
+[9.822007] (-) TimerEvent: {}
+[9.924288] (-) TimerEvent: {}
+[10.026630] (-) TimerEvent: {}
+[10.128342] (-) TimerEvent: {}
+[10.230132] (-) TimerEvent: {}
+[10.331809] (-) TimerEvent: {}
+[10.434189] (-) TimerEvent: {}
+[10.536055] (-) TimerEvent: {}
+[10.637743] (-) TimerEvent: {}
+[10.739933] (-) TimerEvent: {}
+[10.843404] (-) TimerEvent: {}
+[10.946773] (-) TimerEvent: {}
+[11.049786] (-) TimerEvent: {}
+[11.151974] (-) TimerEvent: {}
+[11.253689] (-) TimerEvent: {}
+[11.355732] (-) TimerEvent: {}
+[11.458933] (-) TimerEvent: {}
+[11.560844] (-) TimerEvent: {}
+[11.662062] (-) TimerEvent: {}
+[11.763034] (-) TimerEvent: {}
+[11.864181] (-) TimerEvent: {}
+[11.966485] (-) TimerEvent: {}
+[12.070186] (-) TimerEvent: {}
+[12.173455] (-) TimerEvent: {}
+[12.277023] (-) TimerEvent: {}
+[12.380087] (-) TimerEvent: {}
+[12.481900] (-) TimerEvent: {}
+[12.583596] (-) TimerEvent: {}
+[12.685303] (-) TimerEvent: {}
+[12.787315] (-) TimerEvent: {}
+[12.888876] (-) TimerEvent: {}
+[12.990423] (-) TimerEvent: {}
+[13.092215] (-) TimerEvent: {}
+[13.194034] (-) TimerEvent: {}
+[13.295907] (-) TimerEvent: {}
+[13.397932] (-) TimerEvent: {}
+[13.499430] (-) TimerEvent: {}
+[13.601251] (-) TimerEvent: {}
+[13.703319] (-) TimerEvent: {}
+[13.804506] (-) TimerEvent: {}
+[13.905717] (-) TimerEvent: {}
+[14.007096] (-) TimerEvent: {}
+[14.108779] (-) TimerEvent: {}
+[14.210161] (-) TimerEvent: {}
+[14.311393] (-) TimerEvent: {}
+[14.412682] (-) TimerEvent: {}
+[14.514232] (-) TimerEvent: {}
+[14.615004] (-) TimerEvent: {}
+[14.715790] (-) TimerEvent: {}
+[14.817062] (-) TimerEvent: {}
+[14.918164] (-) TimerEvent: {}
+[15.019006] (-) TimerEvent: {}
+[15.119871] (-) TimerEvent: {}
+[15.220878] (-) TimerEvent: {}
+[15.283456] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:5:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id before \xe2\x80\x98\x1b[01m\x1b[K/\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[15.284887] (twist_50hz_cpp) StderrLine: {'line': b'    5 | \x1b[01;31m\x1b[K/\x1b[m\x1b[K same libs as before except chrono since we dont need it\n'}
+[15.285500] (twist_50hz_cpp) StderrLine: {'line': b'      | \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[15.286068] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:18:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSubscriber\x1b[m\x1b[K\xe2\x80\x99 in namespace \xe2\x80\x98\x1b[01m\x1b[Krclcpp\x1b[m\x1b[K\xe2\x80\x99 does not name a template type\n'}
+[15.286597] (twist_50hz_cpp) StderrLine: {'line': b'   18 |     rclcpp::\x1b[01;31m\x1b[KSubscriber\x1b[m\x1b[K<geometry_msgs::msg::TwistStamped>::SharedPtr subscription_;\n'}
+[15.287153] (twist_50hz_cpp) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.321171] (-) TimerEvent: {}
+[15.330818] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KTwistStampedSubscriber::\x1b[01;32m\x1b[KTwistStampedSubscriber\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.331782] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:12:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksubsription_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Krmw_subscription_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[15.332504] (twist_50hz_cpp) StderrLine: {'line': b'   12 |         \x1b[01;31m\x1b[Ksubsription_\x1b[m\x1b[K = this->create_subscription<geometry_msgs::msg::TwistStamped>("cmd_vel",10, std::bind(&TwistStampedSubscriber::topic_callback,this,_1)); // Need to make the subscriber and bind it to this node and also callback function while considering a placeholder fo the incoming message\n'}
+[15.333028] (twist_50hz_cpp) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.333483] (twist_50hz_cpp) StderrLine: {'line': b'      |         \x1b[32m\x1b[Krmw_subscription_t\x1b[m\x1b[K\n'}
+[15.334892] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:12:153:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K_1\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstd::placeholders::_1\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[15.336003] (twist_50hz_cpp) StderrLine: {'line': b'   12 |         subsription_ = this->create_subscription<geometry_msgs::msg::TwistStamped>("cmd_vel",10, std::bind(&TwistStampedSubscriber::topic_callback,this,\x1b[01;31m\x1b[K_1\x1b[m\x1b[K)); // Need to make the subscriber and bind it to this node and also callback function while considering a placeholder fo the incoming message\n'}
+[15.336759] (twist_50hz_cpp) StderrLine: {'line': b'      |                                                                                                                                                         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[15.337932] (twist_50hz_cpp) StderrLine: {'line': b'      |                                                                                                                                                         \x1b[32m\x1b[Kstd::placeholders::_1\x1b[m\x1b[K\n'}
+[15.338608] (twist_50hz_cpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/utilities.hpp:19\x1b[m\x1b[K,\n'}
+[15.339328] (twist_50hz_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:25\x1b[m\x1b[K,\n'}
+[15.339991] (twist_50hz_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27\x1b[m\x1b[K,\n'}
+[15.340627] (twist_50hz_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175\x1b[m\x1b[K,\n'}
+[15.341394] (twist_50hz_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:2\x1b[m\x1b[K:\n'}
+[15.342378] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/13/functional:294:48:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::placeholders::_1\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[15.343143] (twist_50hz_cpp) StderrLine: {'line': b'  294 |     _GLIBCXX_PLACEHOLDER const _Placeholder<1> \x1b[01;36m\x1b[K_1\x1b[m\x1b[K;\n'}
+[15.343730] (twist_50hz_cpp) StderrLine: {'line': b'      |                                                \x1b[01;36m\x1b[K^~\x1b[m\x1b[K\n'}
+[15.344438] (twist_50hz_cpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K:\n'}
+[15.345063] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid TwistStampedSubscriber::\x1b[01;32m\x1b[Ktopic_callback\x1b[m\x1b[K(geometry_msgs::msg::TwistStamped)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.345589] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:89:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kbase operand of \xe2\x80\x98\x1b[01m\x1b[K->\x1b[m\x1b[K\xe2\x80\x99 has non-pointer type \xe2\x80\x98\x1b[01m\x1b[Kconst geometry_msgs::msg::TwistStamped\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst geometry_msgs::msg::TwistStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[15.346188] (twist_50hz_cpp) StderrLine: {'line': b'   16 |         RCLCPP_INFO(this->get_logger(), "Frame: %s |Linear x: %.2f |Angular z: %.2f",msg\x1b[01;31m\x1b[K->\x1b[m\x1b[Kheader.frame_id, msg->twist.linear.x,msg->twist.angular.z);\n'}
+[15.346734] (twist_50hz_cpp) StderrLine: {'line': b'      |                                                                                         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[15.347319] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:111:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kbase operand of \xe2\x80\x98\x1b[01m\x1b[K->\x1b[m\x1b[K\xe2\x80\x99 has non-pointer type \xe2\x80\x98\x1b[01m\x1b[Kconst geometry_msgs::msg::TwistStamped\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst geometry_msgs::msg::TwistStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[15.347808] (twist_50hz_cpp) StderrLine: {'line': b'   16 |         RCLCPP_INFO(this->get_logger(), "Frame: %s |Linear x: %.2f |Angular z: %.2f",msg->header.frame_id, msg\x1b[01;31m\x1b[K->\x1b[m\x1b[Ktwist.linear.x,msg->twist.angular.z);\n'}
+[15.348358] (twist_50hz_cpp) StderrLine: {'line': b'      |                                                                                                               \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[15.349077] (twist_50hz_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:131:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kbase operand of \xe2\x80\x98\x1b[01m\x1b[K->\x1b[m\x1b[K\xe2\x80\x99 has non-pointer type \xe2\x80\x98\x1b[01m\x1b[Kconst geometry_msgs::msg::TwistStamped\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst geometry_msgs::msg::TwistStamped_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[15.350115] (twist_50hz_cpp) StderrLine: {'line': b'   16 |         RCLCPP_INFO(this->get_logger(), "Frame: %s |Linear x: %.2f |Angular z: %.2f",msg->header.frame_id, msg->twist.linear.x,msg\x1b[01;31m\x1b[K->\x1b[m\x1b[Ktwist.angular.z);\n'}
+[15.350695] (twist_50hz_cpp) StderrLine: {'line': b'      |                                                                                                                                   \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[15.421502] (-) TimerEvent: {}
+[15.522864] (-) TimerEvent: {}
+[15.623686] (-) TimerEvent: {}
+[15.724249] (-) TimerEvent: {}
+[15.824929] (-) TimerEvent: {}
+[15.925814] (-) TimerEvent: {}
+[16.026984] (-) TimerEvent: {}
+[16.127789] (-) TimerEvent: {}
+[16.228607] (-) TimerEvent: {}
+[16.330126] (-) TimerEvent: {}
+[16.432553] (-) TimerEvent: {}
+[16.534219] (-) TimerEvent: {}
+[16.635320] (-) TimerEvent: {}
+[16.736525] (-) TimerEvent: {}
+[16.837625] (-) TimerEvent: {}
+[16.938103] (-) TimerEvent: {}
+[17.038630] (-) TimerEvent: {}
+[17.139322] (-) TimerEvent: {}
+[17.239825] (-) TimerEvent: {}
+[17.340438] (-) TimerEvent: {}
+[17.441234] (-) TimerEvent: {}
+[17.541853] (-) TimerEvent: {}
+[17.606113] (twist_50hz_cpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/sub_node.dir/build.make:76: CMakeFiles/sub_node.dir/src/subscriber.cpp.o] Error 1\n'}
+[17.606743] (twist_50hz_cpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/sub_node.dir/all] Error 2\n'}
+[17.607106] (twist_50hz_cpp) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[17.612543] (twist_50hz_cpp) CommandEnded: {'returncode': 2}
+[17.642135] (-) TimerEvent: {}
+[17.659220] (twist_50hz_cpp) JobEnded: {'identifier': 'twist_50hz_cpp', 'rc': 2}
+[17.671111] (-) EventReactorShutdown: {}

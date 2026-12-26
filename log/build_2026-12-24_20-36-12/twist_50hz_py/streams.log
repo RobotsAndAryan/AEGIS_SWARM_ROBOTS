@@ -1,0 +1,24 @@
+[1.673s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/twist_50hz_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/install.log --install-scripts $base/lib/twist_50hz_py --single-version-externally-managed install_data
+[2.100s] running egg_info
+[2.134s] writing ../../build/twist_50hz_py/twist_50hz_py.egg-info/PKG-INFO
+[2.135s] writing dependency_links to ../../build/twist_50hz_py/twist_50hz_py.egg-info/dependency_links.txt
+[2.135s] writing entry points to ../../build/twist_50hz_py/twist_50hz_py.egg-info/entry_points.txt
+[2.135s] writing requirements to ../../build/twist_50hz_py/twist_50hz_py.egg-info/requires.txt
+[2.135s] writing top-level names to ../../build/twist_50hz_py/twist_50hz_py.egg-info/top_level.txt
+[2.210s] reading manifest file '../../build/twist_50hz_py/twist_50hz_py.egg-info/SOURCES.txt'
+[2.211s] writing manifest file '../../build/twist_50hz_py/twist_50hz_py.egg-info/SOURCES.txt'
+[2.212s] running build
+[2.212s] running build_py
+[2.212s] copying twist_50hz_py/publisher.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/build/lib/twist_50hz_py
+[2.213s] running install
+[2.227s] running install_lib
+[2.269s] copying /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/build/lib/twist_50hz_py/publisher.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages/twist_50hz_py
+[2.270s] byte-compiling /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages/twist_50hz_py/publisher.py to publisher.cpython-312.pyc
+[2.272s] running install_data
+[2.272s] running install_egg_info
+[2.313s] removing '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages/twist_50hz_py-0.0.0-py3.12.egg-info' (and everything under it)
+[2.313s] Copying ../../build/twist_50hz_py/twist_50hz_py.egg-info to /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages/twist_50hz_py-0.0.0-py3.12.egg-info
+[2.315s] running install_scripts
+[2.598s] Installing pub_node script to /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/twist_50hz_py
+[2.598s] writing list of installed files to '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/install.log'
+[2.649s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/twist_50hz_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/install.log --install-scripts $base/lib/twist_50hz_py --single-version-externally-managed install_data

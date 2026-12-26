@@ -1,0 +1,38 @@
+[0.033s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp -- -j16 -l16
+[0.322s] [ 50%] Built target pub_node
+[0.378s] [ 75%] [32mBuilding CXX object CMakeFiles/sub_node.dir/src/subscriber.cpp.o[0m
+[3.481s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.481s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[3.481s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:175[m[K,
+[3.481s]                  from [01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:2[m[K:
+[3.481s] [01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:[m[K In member function ‘[01m[Kvoid TwistStampedSubscriber::[01;32m[Ktopic_callback[m[K(geometry_msgs::msg::TwistStamped_<std::allocator<void> >::SharedPtr)[m[K’:
+[3.481s] [01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:41:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kstd_msgs::msg::Header_<std::allocator<void> >::_frame_id_type[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[3.482s]    16 |         RCLCPP_INFO(this->get_logger(), [01;35m[K"Frame: %s |Linear x: %.2f |Angular z: %.2f"[m[K,msg->header.frame_id, msg->twist.linear.x,msg->twist.angular.z);
+[3.482s]       |                                         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.482s] [01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp/src/subscriber.cpp:16:50:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[3.482s]    16 |         RCLCPP_INFO(this->get_logger(), "Frame: [01;36m[K%s[m[K |Linear x: %.2f |Angular z: %.2f",msg->header.frame_id, msg->twist.linear.x,msg->twist.angular.z);
+[3.482s]       |                                                 [01;36m[K~^[m[K
+[3.482s]       |                                                  [01;36m[K|[m[K
+[3.482s]       |                                                  [01;36m[Kchar*[m[K
+[10.473s] [100%] [32m[1mLinking CXX executable sub_node[0m
+[11.141s] [100%] Built target sub_node
+[11.171s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp -- -j16 -l16
+[11.197s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp
+[11.216s] -- Install configuration: ""
+[11.217s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/twist_50hz_cpp/pub_node
+[11.220s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/package_run_dependencies/twist_50hz_cpp
+[11.220s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/parent_prefix_path/twist_50hz_cpp
+[11.221s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/ament_prefix_path.sh
+[11.222s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/ament_prefix_path.dsv
+[11.223s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/path.sh
+[11.224s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/path.dsv
+[11.225s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.bash
+[11.226s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.sh
+[11.227s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.zsh
+[11.228s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.dsv
+[11.229s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.dsv
+[11.230s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/packages/twist_50hz_cpp
+[11.231s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/cmake/twist_50hz_cppConfig.cmake
+[11.231s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/cmake/twist_50hz_cppConfig-version.cmake
+[11.232s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.xml
+[11.233s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp

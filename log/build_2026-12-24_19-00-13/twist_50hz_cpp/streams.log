@@ -1,0 +1,48 @@
+[0.013s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp -- -j16 -l16
+[0.041s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.384s] -- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.497s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.533s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.576s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.622s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.825s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.835s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.008s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.050s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.099s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.316s] -- Found geometry_msgs: 5.3.8 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.411s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.614s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.615s] -- Configured cppcheck include dirs: 
+[1.615s] -- Configured cppcheck exclude dirs and/or files: 
+[1.618s] -- Added test 'lint_cmake' to check CMake code style
+[1.621s] -- Added test 'uncrustify' to check C / C++ code style
+[1.621s] -- Configured uncrustify additional arguments: 
+[1.624s] -- Added test 'xmllint' to check XML markup files
+[1.627s] -- Configuring done (1.6s)
+[1.666s] -- Generating done (0.0s)
+[1.684s] -- Build files have been written to: /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp
+[1.807s] [ 50%] [32mBuilding CXX object CMakeFiles/pub_node.dir/src/publisher.cpp.o[0m
+[8.296s] [100%] [32m[1mLinking CXX executable pub_node[0m
+[8.528s] [100%] Built target pub_node
+[8.541s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp -- -j16 -l16
+[8.553s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp
+[8.562s] -- Install configuration: ""
+[8.563s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/twist_50hz_cpp/pub_node
+[8.563s] -- Set non-toolchain portion of runtime path of "/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/twist_50hz_cpp/pub_node" to ""
+[8.564s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/package_run_dependencies/twist_50hz_cpp
+[8.564s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/parent_prefix_path/twist_50hz_cpp
+[8.565s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/ament_prefix_path.sh
+[8.565s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/ament_prefix_path.dsv
+[8.565s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/path.sh
+[8.565s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/environment/path.dsv
+[8.566s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.bash
+[8.566s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.sh
+[8.567s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.zsh
+[8.568s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/local_setup.dsv
+[8.568s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.dsv
+[8.569s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/ament_index/resource_index/packages/twist_50hz_cpp
+[8.569s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/cmake/twist_50hz_cppConfig.cmake
+[8.570s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/cmake/twist_50hz_cppConfig-version.cmake
+[8.570s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.xml
+[8.571s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp

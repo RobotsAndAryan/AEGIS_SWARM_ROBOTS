@@ -1,0 +1,3 @@
+[console_scripts]
+pub_node = twist_50hz_py.publisher:main
+sub_node = twist_50hz_py.subscriber:main
