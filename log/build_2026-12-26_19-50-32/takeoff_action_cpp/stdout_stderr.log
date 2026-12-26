@@ -1,0 +1,8 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/takeoffserver.dir/src/server.cpp.o[0m
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_cpp/src/server.cpp:[m[K In lambda function:
+[01m[K/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_cpp/src/server.cpp:36:22:[m[K [01;31m[Kerror: [m[Kdeduced type ‘[01m[Kvoid[m[K’ for ‘[01m[Kexecute_in_thread[m[K’ is incomplete
+   36 |                 auto [01;31m[Kexecute_in_thread[m[K = std::thread{[this, goal_handle](){return this->execute(goal_handle);}}.detach();
+      |                      [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/takeoffserver.dir/build.make:76: CMakeFiles/takeoffserver.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/takeoffserver.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

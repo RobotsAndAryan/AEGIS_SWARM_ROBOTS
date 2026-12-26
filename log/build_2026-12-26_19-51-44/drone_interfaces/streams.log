@@ -1,0 +1,162 @@
+[0.022s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces -- -j16 -l16
+[0.095s] [  2%] Built target drone_interfaces__rosidl_generator_type_description
+[0.096s] [  5%] Built target drone_interfaces__rs
+[0.113s] [  5%] Built target ament_cmake_python_copy_drone_interfaces
+[0.124s] [ 20%] Built target drone_interfaces__rosidl_generator_c
+[0.129s] [ 22%] Built target drone_interfaces__cpp
+[0.155s] [ 31%] Built target drone_interfaces__rosidl_typesupport_fastrtps_c
+[0.156s] [ 40%] Built target drone_interfaces__rosidl_typesupport_c
+[0.159s] [ 48%] Built target drone_interfaces__rosidl_typesupport_introspection_c
+[0.165s] [ 57%] Built target drone_interfaces__rosidl_typesupport_cpp
+[0.165s] [ 65%] Built target drone_interfaces__rosidl_typesupport_introspection_cpp
+[0.170s] [ 74%] Built target drone_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.199s] [ 74%] Built target drone_interfaces
+[0.226s] [ 77%] Built target drone_interfaces__py
+[0.264s] [ 82%] Built target drone_interfaces__rosidl_generator_py
+[0.304s] [ 88%] Built target drone_interfaces_s__rosidl_typesupport_c
+[0.305s] [ 94%] Built target drone_interfaces_s__rosidl_typesupport_introspection_c
+[0.307s] [100%] Built target drone_interfaces_s__rosidl_typesupport_fastrtps_c
+[0.431s] running egg_info
+[0.453s] writing drone_interfaces.egg-info/PKG-INFO
+[0.453s] writing dependency_links to drone_interfaces.egg-info/dependency_links.txt
+[0.454s] writing top-level names to drone_interfaces.egg-info/top_level.txt
+[0.514s] reading manifest file 'drone_interfaces.egg-info/SOURCES.txt'
+[0.515s] writing manifest file 'drone_interfaces.egg-info/SOURCES.txt'
+[0.546s] [100%] Built target ament_cmake_python_build_drone_interfaces_egg
+[0.561s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces -- -j16 -l16
+[0.563s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces
+[0.573s] -- Install configuration: ""
+[0.573s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/ament_index/resource_index/rosidl_interfaces/drone_interfaces
+[0.574s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/action/TakeOff.json
+[0.574s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces
+[0.574s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action
+[0.574s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/take_off.h
+[0.575s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail
+[0.575s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__functions.h
+[0.575s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__description.c
+[0.575s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__type_support.h
+[0.575s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__struct.h
+[0.576s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__functions.c
+[0.576s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__type_support.c
+[0.576s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg
+[0.576s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg/rosidl_generator_c__visibility_control.h
+[0.577s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/library_path.sh
+[0.577s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/library_path.dsv
+[0.577s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_generator_c.so
+[0.577s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces
+[0.577s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action
+[0.578s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail
+[0.578s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__rosidl_typesupport_fastrtps_c.h
+[0.578s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg
+[0.578s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.578s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_typesupport_fastrtps_c.so
+[0.578s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces
+[0.579s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action
+[0.579s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail
+[0.579s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__type_support.c
+[0.579s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__rosidl_typesupport_introspection_c.h
+[0.579s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg
+[0.579s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.580s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_typesupport_introspection_c.so
+[0.580s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_typesupport_c.so
+[0.580s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces
+[0.580s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action
+[0.580s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/take_off.hpp
+[0.581s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail
+[0.581s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__type_support.hpp
+[0.581s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__struct.hpp
+[0.581s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__builder.hpp
+[0.581s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__traits.hpp
+[0.582s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg
+[0.582s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.582s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces
+[0.582s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action
+[0.582s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail
+[0.583s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__rosidl_typesupport_fastrtps_cpp.hpp
+[0.583s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/dds_fastrtps
+[0.583s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg
+[0.583s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.583s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[0.583s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces
+[0.584s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action
+[0.584s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail
+[0.584s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__type_support.cpp
+[0.584s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/include/drone_interfaces/drone_interfaces/action/detail/take_off__rosidl_typesupport_introspection_cpp.hpp
+[0.584s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_typesupport_introspection_cpp.so
+[0.584s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_typesupport_cpp.so
+[0.585s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/pythonpath.sh
+[0.585s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/pythonpath.dsv
+[0.585s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces-0.0.0-py3.12.egg-info
+[0.585s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[0.585s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[0.585s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[0.585s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/action
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/action/_take_off.py
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/action/_take_off_s.c
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/action/__init__.py
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/_drone_interfaces_s.ep.rosidl_typesupport_c.c
+[0.586s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/_drone_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[0.587s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/drone_interfaces_s__rosidl_typesupport_c.so
+[0.587s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/__init__.py
+[0.587s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/drone_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[0.587s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/drone_interfaces_s__rosidl_typesupport_introspection_c.so
+[0.587s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/_drone_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.616s] Listing '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces'...
+[0.616s] Listing '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/action'...
+[0.621s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/drone_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[0.622s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/drone_interfaces_s__rosidl_typesupport_introspection_c.so
+[0.623s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages/drone_interfaces/drone_interfaces_s__rosidl_typesupport_c.so
+[0.623s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/libdrone_interfaces__rosidl_generator_py.so
+[0.624s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust
+[0.624s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/build.rs
+[0.624s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/Cargo.toml
+[0.625s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/src
+[0.625s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/src/action
+[0.626s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/src/action/rmw.rs
+[0.626s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/src/action.rs
+[0.626s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/rust/src/lib.rs
+[0.627s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/action/TakeOff.idl
+[0.627s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/action/TakeOff.action
+[0.627s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/ament_index/resource_index/package_run_dependencies/drone_interfaces
+[0.628s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/ament_index/resource_index/parent_prefix_path/drone_interfaces
+[0.628s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/ament_prefix_path.sh
+[0.629s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/ament_prefix_path.dsv
+[0.630s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/path.sh
+[0.630s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/environment/path.dsv
+[0.631s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/local_setup.bash
+[0.631s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/local_setup.sh
+[0.631s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/local_setup.zsh
+[0.632s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/local_setup.dsv
+[0.632s] -- Installing: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.dsv
+[0.633s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/ament_index/resource_index/packages/drone_interfaces
+[0.633s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_generator_cExport.cmake
+[0.633s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_generator_cExport-noconfig.cmake
+[0.634s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[0.634s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.634s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[0.635s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.635s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_cExport.cmake
+[0.635s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[0.636s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_generator_cppExport.cmake
+[0.637s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.637s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.638s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[0.638s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.639s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_cppExport.cmake
+[0.639s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[0.640s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_generator_pyExport.cmake
+[0.640s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/export_drone_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[0.641s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/rosidl_cmake-extras.cmake
+[0.641s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.642s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.643s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[0.644s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[0.644s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.645s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.646s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[0.647s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfacesConfig.cmake
+[0.648s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/cmake/drone_interfacesConfig-version.cmake
+[0.648s] -- Up-to-date: /home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.xml
+[0.649s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces

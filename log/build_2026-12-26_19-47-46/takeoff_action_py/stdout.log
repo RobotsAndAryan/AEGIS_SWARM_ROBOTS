@@ -1,0 +1,33 @@
+running egg_info
+creating ../../build/takeoff_action_py/takeoff_action_py.egg-info
+writing ../../build/takeoff_action_py/takeoff_action_py.egg-info/PKG-INFO
+writing dependency_links to ../../build/takeoff_action_py/takeoff_action_py.egg-info/dependency_links.txt
+writing requirements to ../../build/takeoff_action_py/takeoff_action_py.egg-info/requires.txt
+writing top-level names to ../../build/takeoff_action_py/takeoff_action_py.egg-info/top_level.txt
+writing manifest file '../../build/takeoff_action_py/takeoff_action_py.egg-info/SOURCES.txt'
+reading manifest file '../../build/takeoff_action_py/takeoff_action_py.egg-info/SOURCES.txt'
+writing manifest file '../../build/takeoff_action_py/takeoff_action_py.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py
+copying takeoff_action_py/__init__.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py
+copying takeoff_action_py/server.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py
+running install
+running install_lib
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py
+copying /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py/__init__.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py
+copying /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py/server.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py
+byte-compiling /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py/server.py to server.cpython-312.pyc
+running install_data
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index/resource_index
+creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index/resource_index/packages
+copying resource/takeoff_action_py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index/resource_index/packages
+copying package.xml -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py
+running install_egg_info
+Copying ../../build/takeoff_action_py/takeoff_action_py.egg-info to /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/install.log'

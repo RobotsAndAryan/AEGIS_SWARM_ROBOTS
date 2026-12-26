@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from drone_interfaces/action/TakeOff.action
+// generated code does not contain a copyright notice
+
+
+module drone_interfaces {
+  module action {
+    struct TakeOff_Goal {
+      double target_z;
+    };
+    struct TakeOff_Result {
+      boolean success;
+    };
+    struct TakeOff_Feedback {
+      double current_z;
+    };
+  };
+};

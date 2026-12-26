@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "drone_interfaces/action/TakeOff_Feedback",
+      "fields": [
+        {
+          "name": "current_z",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "drone_interfaces/action/TakeOff_Feedback",
+      "hash_string": "RIHS01_04b6a567cb718fd310ba9acb3a5c8939209b9d131e8ae17020f9e13bc6617b29"
+    }
+  ]
+}

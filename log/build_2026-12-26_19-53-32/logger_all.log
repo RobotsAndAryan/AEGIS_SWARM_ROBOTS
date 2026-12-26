@@ -1,0 +1,387 @@
+[0.210s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.210s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x76e90cd73ec0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x76e90ceebd70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x76e90ceebd70>>, mixin_verb=('build',))
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.321s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.321s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/aryan-naik/Documents/Home/Career/aegis_ws'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.322s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.348s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.349s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extension 'ignore'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extension 'ignore_ament_install'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extensions ['colcon_pkg']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extension 'colcon_pkg'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extensions ['colcon_meta']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extension 'colcon_meta'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extensions ['ros']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/drone_interfaces) by extension 'ros'
+[0.352s] DEBUG:colcon.colcon_core.package_identification:Package 'src/drone_interfaces' with type 'ros.ament_cmake' and name 'drone_interfaces'
+[0.352s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extension 'ignore'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extension 'ignore_ament_install'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extensions ['colcon_pkg']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extension 'colcon_pkg'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extensions ['colcon_meta']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extension 'colcon_meta'
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extensions ['ros']
+[0.353s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_cpp) by extension 'ros'
+[0.354s] DEBUG:colcon.colcon_core.package_identification:Package 'src/takeoff_action_cpp' with type 'ros.ament_cmake' and name 'takeoff_action_cpp'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extensions ['ignore', 'ignore_ament_install']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extension 'ignore'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extension 'ignore_ament_install'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extensions ['colcon_pkg']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extension 'colcon_pkg'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extensions ['colcon_meta']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extension 'colcon_meta'
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extensions ['ros']
+[0.354s] Level 1:colcon.colcon_core.package_identification:_identify(src/takeoff_action_py) by extension 'ros'
+[0.355s] DEBUG:colcon.colcon_core.package_identification:Package 'src/takeoff_action_py' with type 'ros.ament_python' and name 'takeoff_action_py'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extension 'ignore'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extension 'ignore_ament_install'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extensions ['colcon_pkg']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extension 'colcon_pkg'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extensions ['colcon_meta']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extension 'colcon_meta'
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extensions ['ros']
+[0.355s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_cpp) by extension 'ros'
+[0.355s] DEBUG:colcon.colcon_core.package_identification:Package 'src/twist_50hz_cpp' with type 'ros.ament_cmake' and name 'twist_50hz_cpp'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extensions ['ignore', 'ignore_ament_install']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extension 'ignore'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extension 'ignore_ament_install'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extensions ['colcon_pkg']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extension 'colcon_pkg'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extensions ['colcon_meta']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extension 'colcon_meta'
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extensions ['ros']
+[0.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/twist_50hz_py) by extension 'ros'
+[0.357s] DEBUG:colcon.colcon_core.package_identification:Package 'src/twist_50hz_py' with type 'ros.ament_python' and name 'twist_50hz_py'
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.377s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.377s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.380s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/aryan-naik/Documents/Home/Career/aegis_ws/install
+[0.381s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 323 installed packages in /opt/ros/jazzy
+[0.383s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.436s] Level 5:colcon.colcon_core.verb:set package 'drone_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.436s] DEBUG:colcon.colcon_core.verb:Building package 'drone_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces', 'merge_install': False, 'path': '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/drone_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'cmake_args' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'cmake_target' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.437s] DEBUG:colcon.colcon_core.verb:Building package 'twist_50hz_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp', 'merge_install': False, 'path': '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp', 'symlink_install': False, 'test_result_base': None}
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'cmake_args' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'cmake_target' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'twist_50hz_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.437s] DEBUG:colcon.colcon_core.verb:Building package 'twist_50hz_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py', 'merge_install': False, 'path': '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py', 'symlink_install': False, 'test_result_base': None}
+[0.437s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'cmake_target' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.438s] DEBUG:colcon.colcon_core.verb:Building package 'takeoff_action_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp', 'merge_install': False, 'path': '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_cpp', 'symlink_install': False, 'test_result_base': None}
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'cmake_target' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.438s] Level 5:colcon.colcon_core.verb:set package 'takeoff_action_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.438s] DEBUG:colcon.colcon_core.verb:Building package 'takeoff_action_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py', 'merge_install': False, 'path': '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py', 'symlink_install': False, 'test_result_base': None}
+[0.438s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.439s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.440s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/drone_interfaces' with build type 'ament_cmake'
+[0.440s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/drone_interfaces'
+[0.442s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.442s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.442s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.446s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp' with build type 'ament_cmake'
+[0.446s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_cpp'
+[0.447s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.447s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.450s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py' with build type 'ament_python'
+[0.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('twist_50hz_py', 'ament_prefix_path')
+[0.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/hook/ament_prefix_path.ps1'
+[0.451s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/hook/ament_prefix_path.dsv'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/hook/ament_prefix_path.sh'
+[0.453s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.453s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.466s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces -- -j16 -l16
+[0.475s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp -- -j16 -l16
+[1.196s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py'
+[1.196s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.209s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp -- -j16 -l16
+[1.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp
+[1.254s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(twist_50hz_cpp)
+[1.256s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_cpp
+[1.262s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp' for CMake module files
+[1.263s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp' for CMake config files
+[1.263s] Level 1:colcon.colcon_core.shell:create_environment_hook('twist_50hz_cpp', 'cmake_prefix_path')
+[1.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/hook/cmake_prefix_path.ps1'
+[1.265s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/hook/cmake_prefix_path.dsv'
+[1.266s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/hook/cmake_prefix_path.sh'
+[1.268s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib'
+[1.269s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/bin'
+[1.269s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/pkgconfig/twist_50hz_cpp.pc'
+[1.270s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/python3.12/site-packages'
+[1.271s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/bin'
+[1.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.ps1'
+[1.274s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.dsv'
+[1.276s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.sh'
+[1.277s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.bash'
+[1.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.zsh'
+[1.280s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/colcon-core/packages/twist_50hz_cpp)
+[1.282s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(twist_50hz_cpp)
+[1.282s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp' for CMake module files
+[1.283s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp' for CMake config files
+[1.284s] Level 1:colcon.colcon_core.shell:create_environment_hook('twist_50hz_cpp', 'cmake_prefix_path')
+[1.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/hook/cmake_prefix_path.ps1'
+[1.285s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/hook/cmake_prefix_path.dsv'
+[1.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/hook/cmake_prefix_path.sh'
+[1.287s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib'
+[1.287s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/bin'
+[1.287s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/pkgconfig/twist_50hz_cpp.pc'
+[1.288s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/lib/python3.12/site-packages'
+[1.289s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/bin'
+[1.289s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.ps1'
+[1.291s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.dsv'
+[1.292s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.sh'
+[1.293s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.bash'
+[1.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/twist_50hz_cpp/package.zsh'
+[1.296s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_cpp/share/colcon-core/packages/twist_50hz_cpp)
+[1.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces -- -j16 -l16
+[1.583s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces
+[1.712s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(drone_interfaces)
+[1.712s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces' for CMake module files
+[1.713s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/drone_interfaces
+[1.714s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces' for CMake config files
+[1.714s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_interfaces', 'cmake_prefix_path')
+[1.715s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/cmake_prefix_path.ps1'
+[1.715s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/cmake_prefix_path.dsv'
+[1.716s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/cmake_prefix_path.sh'
+[1.718s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib'
+[1.718s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_interfaces', 'ld_library_path_lib')
+[1.718s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/ld_library_path_lib.ps1'
+[1.720s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/ld_library_path_lib.dsv'
+[1.722s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/ld_library_path_lib.sh'
+[1.723s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/bin'
+[1.723s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/pkgconfig/drone_interfaces.pc'
+[1.724s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages'
+[1.725s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_interfaces', 'pythonpath')
+[1.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/pythonpath.ps1'
+[1.726s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/pythonpath.dsv'
+[1.727s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/pythonpath.sh'
+[1.728s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/bin'
+[1.729s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.ps1'
+[1.730s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.dsv'
+[1.732s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.sh'
+[1.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.bash'
+[1.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.zsh'
+[1.734s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/colcon-core/packages/drone_interfaces)
+[1.735s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(drone_interfaces)
+[1.736s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces' for CMake module files
+[1.737s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces' for CMake config files
+[1.738s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_interfaces', 'cmake_prefix_path')
+[1.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/cmake_prefix_path.ps1'
+[1.739s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/cmake_prefix_path.dsv'
+[1.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/cmake_prefix_path.sh'
+[1.741s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib'
+[1.742s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_interfaces', 'ld_library_path_lib')
+[1.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/ld_library_path_lib.ps1'
+[1.743s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/ld_library_path_lib.dsv'
+[1.743s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/ld_library_path_lib.sh'
+[1.744s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/bin'
+[1.744s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/pkgconfig/drone_interfaces.pc'
+[1.744s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/lib/python3.12/site-packages'
+[1.745s] Level 1:colcon.colcon_core.shell:create_environment_hook('drone_interfaces', 'pythonpath')
+[1.745s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/pythonpath.ps1'
+[1.746s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/pythonpath.dsv'
+[1.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/hook/pythonpath.sh'
+[1.748s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/bin'
+[1.748s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.ps1'
+[1.749s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.dsv'
+[1.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.sh'
+[1.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.bash'
+[1.752s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/drone_interfaces/package.zsh'
+[1.752s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/drone_interfaces/share/colcon-core/packages/drone_interfaces)
+[1.753s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_cpp' with build type 'ament_cmake'
+[1.753s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_cpp'
+[1.753s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.753s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.761s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py' with build type 'ament_python'
+[1.762s] Level 1:colcon.colcon_core.shell:create_environment_hook('takeoff_action_py', 'ament_prefix_path')
+[1.762s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/hook/ament_prefix_path.ps1'
+[1.763s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/hook/ament_prefix_path.dsv'
+[1.764s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/hook/ament_prefix_path.sh'
+[1.765s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.765s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp -- -j16 -l16
+[2.378s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py'
+[2.379s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.379s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.737s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: init_catalog, test, compile_catalog, build_py, extract_messages, install_scripts, upload_docs, build, bdist_egg, clean, setopt, bdist, register, easy_install, symlink_data, upload, update_catalog, install_data, editable_wheel, rotate, install_lib, bdist_rpm, alias, dist_info, saveopts, install_egg_info, install, sdist, bdist_dumb, install_headers, build_ext, build_clib, pytest, build_scripts, check, develop, egg_info, ptr, bdist_wheel
+[2.743s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/twist_50hz_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/install.log --install-scripts $base/lib/twist_50hz_py --single-version-externally-managed install_data
+[3.847s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: init_catalog, test, compile_catalog, build_py, extract_messages, install_scripts, upload_docs, build, bdist_egg, clean, setopt, bdist, register, easy_install, symlink_data, upload, update_catalog, install_data, editable_wheel, rotate, install_lib, bdist_rpm, alias, dist_info, saveopts, install_egg_info, install, sdist, bdist_dumb, install_headers, build_ext, build_clib, pytest, build_scripts, check, develop, egg_info, ptr, bdist_wheel
+[3.852s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/takeoff_action_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/install.log --install-scripts $base/lib/takeoff_action_py --single-version-externally-managed install_data
+[3.955s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py' for CMake module files
+[3.956s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/twist_50hz_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/twist_50hz_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/twist_50hz_py/install.log --install-scripts $base/lib/twist_50hz_py --single-version-externally-managed install_data
+[3.957s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py' for CMake config files
+[3.958s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib'
+[3.958s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/bin'
+[3.958s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/pkgconfig/twist_50hz_py.pc'
+[3.959s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/lib/python3.12/site-packages'
+[3.959s] Level 1:colcon.colcon_core.shell:create_environment_hook('twist_50hz_py', 'pythonpath')
+[3.959s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/hook/pythonpath.ps1'
+[3.960s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/hook/pythonpath.dsv'
+[3.961s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/hook/pythonpath.sh'
+[3.962s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/bin'
+[3.963s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(twist_50hz_py)
+[3.963s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/package.ps1'
+[3.964s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/package.dsv'
+[3.965s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/package.sh'
+[3.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/package.bash'
+[3.967s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/twist_50hz_py/package.zsh'
+[3.968s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py/share/colcon-core/packages/twist_50hz_py)
+[4.834s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py' for CMake module files
+[4.836s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/takeoff_action_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/install.log --install-scripts $base/lib/takeoff_action_py --single-version-externally-managed install_data
+[4.837s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py' for CMake config files
+[4.838s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib'
+[4.839s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/bin'
+[4.839s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/pkgconfig/takeoff_action_py.pc'
+[4.839s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages'
+[4.839s] Level 1:colcon.colcon_core.shell:create_environment_hook('takeoff_action_py', 'pythonpath')
+[4.840s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/hook/pythonpath.ps1'
+[4.841s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/hook/pythonpath.dsv'
+[4.842s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/hook/pythonpath.sh'
+[4.843s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/bin'
+[4.843s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(takeoff_action_py)
+[4.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/package.ps1'
+[4.845s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/package.dsv'
+[4.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/package.sh'
+[4.847s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/package.bash'
+[4.847s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py/package.zsh'
+[4.848s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/colcon-core/packages/takeoff_action_py)
+[7.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp -- -j16 -l16
+[7.612s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp
+[7.633s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(takeoff_action_cpp)
+[7.633s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp' for CMake module files
+[7.634s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp
+[7.635s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp' for CMake config files
+[7.635s] Level 1:colcon.colcon_core.shell:create_environment_hook('takeoff_action_cpp', 'cmake_prefix_path')
+[7.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/hook/cmake_prefix_path.ps1'
+[7.636s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/hook/cmake_prefix_path.dsv'
+[7.637s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/hook/cmake_prefix_path.sh'
+[7.638s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/lib'
+[7.638s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/bin'
+[7.638s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/lib/pkgconfig/takeoff_action_cpp.pc'
+[7.638s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/lib/python3.12/site-packages'
+[7.639s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/bin'
+[7.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.ps1'
+[7.640s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.dsv'
+[7.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.sh'
+[7.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.bash'
+[7.642s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.zsh'
+[7.642s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/colcon-core/packages/takeoff_action_cpp)
+[7.643s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(takeoff_action_cpp)
+[7.643s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp' for CMake module files
+[7.644s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp' for CMake config files
+[7.644s] Level 1:colcon.colcon_core.shell:create_environment_hook('takeoff_action_cpp', 'cmake_prefix_path')
+[7.644s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/hook/cmake_prefix_path.ps1'
+[7.645s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/hook/cmake_prefix_path.dsv'
+[7.645s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/hook/cmake_prefix_path.sh'
+[7.646s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/lib'
+[7.646s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/bin'
+[7.646s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/lib/pkgconfig/takeoff_action_cpp.pc'
+[7.647s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/lib/python3.12/site-packages'
+[7.647s] Level 1:colcon.colcon_core.environment:checking '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/bin'
+[7.647s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.ps1'
+[7.648s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.dsv'
+[7.649s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.sh'
+[7.649s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.bash'
+[7.650s] INFO:colcon.colcon_core.shell:Creating package script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/takeoff_action_cpp/package.zsh'
+[7.650s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_cpp/share/colcon-core/packages/takeoff_action_cpp)
+[7.650s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.650s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.651s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.651s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.661s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.661s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.661s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[7.683s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[7.683s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/local_setup.ps1'
+[7.684s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/_local_setup_util_ps1.py'
+[7.687s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/setup.ps1'
+[7.689s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/local_setup.sh'
+[7.690s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/_local_setup_util_sh.py'
+[7.691s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/setup.sh'
+[7.693s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/local_setup.bash'
+[7.694s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/setup.bash'
+[7.697s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/local_setup.zsh'
+[7.698s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aryan-naik/Documents/Home/Career/aegis_ws/install/setup.zsh'

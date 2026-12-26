@@ -1,0 +1,35 @@
+[0.977s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/takeoff_action_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/install.log --install-scripts $base/lib/takeoff_action_py --single-version-externally-managed install_data
+[1.278s] running egg_info
+[1.278s] creating ../../build/takeoff_action_py/takeoff_action_py.egg-info
+[1.301s] writing ../../build/takeoff_action_py/takeoff_action_py.egg-info/PKG-INFO
+[1.301s] writing dependency_links to ../../build/takeoff_action_py/takeoff_action_py.egg-info/dependency_links.txt
+[1.302s] writing requirements to ../../build/takeoff_action_py/takeoff_action_py.egg-info/requires.txt
+[1.302s] writing top-level names to ../../build/takeoff_action_py/takeoff_action_py.egg-info/top_level.txt
+[1.302s] writing manifest file '../../build/takeoff_action_py/takeoff_action_py.egg-info/SOURCES.txt'
+[1.348s] reading manifest file '../../build/takeoff_action_py/takeoff_action_py.egg-info/SOURCES.txt'
+[1.349s] writing manifest file '../../build/takeoff_action_py/takeoff_action_py.egg-info/SOURCES.txt'
+[1.349s] running build
+[1.349s] running build_py
+[1.349s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build
+[1.350s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib
+[1.350s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py
+[1.350s] copying takeoff_action_py/__init__.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py
+[1.350s] copying takeoff_action_py/server.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py
+[1.350s] running install
+[1.357s] running install_lib
+[1.381s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py
+[1.381s] copying /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py/__init__.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py
+[1.381s] copying /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build/lib/takeoff_action_py/server.py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py
+[1.381s] byte-compiling /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py/__init__.py to __init__.cpython-312.pyc
+[1.382s] byte-compiling /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py/server.py to server.cpython-312.pyc
+[1.382s] running install_data
+[1.382s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index
+[1.382s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index/resource_index
+[1.382s] creating /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index/resource_index/packages
+[1.383s] copying resource/takeoff_action_py -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/ament_index/resource_index/packages
+[1.383s] copying package.xml -> /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/share/takeoff_action_py
+[1.383s] running install_egg_info
+[1.406s] Copying ../../build/takeoff_action_py/takeoff_action_py.egg-info to /home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages/takeoff_action_py-0.0.0-py3.12.egg-info
+[1.407s] running install_scripts
+[1.560s] writing list of installed files to '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/install.log'
+[1.588s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/src/takeoff_action_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/takeoff_action_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/takeoff_action_py build --build-base /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/build install --record /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_py/install.log --install-scripts $base/lib/takeoff_action_py --single-version-externally-managed install_data
