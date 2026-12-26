@@ -28,7 +28,7 @@ public:
         goal_msg.target_z = target_altitude;
 
         auto send_goal_options = rclcpp_action::Client<TakeOff>::SendGoalOptions();
-
+        
         send_goal_options.goal_response_callback = [this](
             const GoalHandleTakeOff::SharedPtr& goal_handle){
                 if (!goal_handle){
@@ -53,6 +53,7 @@ public:
             rclcpp::shutdown();
 
         };
+        
 
         this->client_->async_send_goal(goal_msg, send_goal_options);
 
