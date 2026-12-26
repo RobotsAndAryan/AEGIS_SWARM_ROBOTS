@@ -210,6 +210,43 @@ takeoffserver/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffserver.dir/build.make CMakeFiles/takeoffserver.dir/build
 .PHONY : takeoffserver/fast
 
+#=============================================================================
+# Target rules for targets named takeoffclient
+
+# Build rule for target.
+takeoffclient: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 takeoffclient
+.PHONY : takeoffclient
+
+# fast build rule for target.
+takeoffclient/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/build
+.PHONY : takeoffclient/fast
+
+src/client.o: src/client.cpp.o
+.PHONY : src/client.o
+
+# target to build an object file
+src/client.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/src/client.cpp.o
+.PHONY : src/client.cpp.o
+
+src/client.i: src/client.cpp.i
+.PHONY : src/client.i
+
+# target to preprocess a source file
+src/client.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/src/client.cpp.i
+.PHONY : src/client.cpp.i
+
+src/client.s: src/client.cpp.s
+.PHONY : src/client.s
+
+# target to generate assembly for a file
+src/client.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/src/client.cpp.s
+.PHONY : src/client.cpp.s
+
 src/server.o: src/server.cpp.o
 .PHONY : src/server.o
 
@@ -249,7 +286,11 @@ help:
 	@echo "... test"
 	@echo "... takeoff_action_cpp_uninstall"
 	@echo "... uninstall"
+	@echo "... takeoffclient"
 	@echo "... takeoffserver"
+	@echo "... src/client.o"
+	@echo "... src/client.i"
+	@echo "... src/client.s"
 	@echo "... src/server.o"
 	@echo "... src/server.i"
 	@echo "... src/server.s"

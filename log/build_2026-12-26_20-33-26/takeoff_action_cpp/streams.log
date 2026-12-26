@@ -1,0 +1,8 @@
+[0.024s] Invoking command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp -- -j16 -l16
+[0.060s] [31mCMake Error at CMakeLists.txt:27:
+[0.060s]   Parse error.  Expected a command name, got unquoted argument with text "'".
+[0.060s] 
+[0.061s] [0m
+[0.061s] -- Configuring incomplete, errors occurred!
+[0.063s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.414s] Invoked command in '/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aryan-naik/Documents/Home/Career/aegis_ws/install/twist_50hz_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp -- -j16 -l16

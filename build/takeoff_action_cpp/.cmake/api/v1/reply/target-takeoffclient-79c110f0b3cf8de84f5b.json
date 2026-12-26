@@ -2,7 +2,7 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "takeoffserver"
+			"path" : "takeoffclient"
 		}
 	],
 	"backtrace" : 1,
@@ -67,19 +67,19 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 26,
+				"line" : 29,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 29,
+				"line" : 32,
 				"parent" : 0
 			},
 			{
 				"command" : 3,
 				"file" : 0,
-				"line" : 27,
+				"line" : 30,
 				"parent" : 0
 			},
 			{
@@ -714,7 +714,7 @@
 			]
 		}
 	],
-	"id" : "takeoffserver::@6890427a1f51a3e7e1df",
+	"id" : "takeoffclient::@6890427a1f51a3e7e1df",
 	"install" : 
 	{
 		"destinations" : 
@@ -1233,8 +1233,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "takeoffserver",
-	"nameOnDisk" : "takeoffserver",
+	"name" : "takeoffclient",
+	"nameOnDisk" : "takeoffclient",
 	"paths" : 
 	{
 		"build" : ".",
@@ -1255,7 +1255,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "src/server.cpp",
+			"path" : "src/client.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],

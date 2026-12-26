@@ -64,6 +64,7 @@ CMAKE_BINARY_DIR = /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff
 
 # The main recursive "all" target.
 all: CMakeFiles/takeoffserver.dir/all
+all: CMakeFiles/takeoffclient.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -74,6 +75,7 @@ preinstall:
 clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/takeoff_action_cpp_uninstall.dir/clean
 clean: CMakeFiles/takeoffserver.dir/clean
+clean: CMakeFiles/takeoffclient.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -135,7 +137,7 @@ CMakeFiles/takeoff_action_cpp_uninstall.dir/clean:
 CMakeFiles/takeoffserver.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffserver.dir/build.make CMakeFiles/takeoffserver.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffserver.dir/build.make CMakeFiles/takeoffserver.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp/CMakeFiles --progress-num=1,2 "Built target takeoffserver"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp/CMakeFiles --progress-num=3,4 "Built target takeoffserver"
 .PHONY : CMakeFiles/takeoffserver.dir/all
 
 # Build rule for subdir invocation for target.
@@ -153,6 +155,32 @@ takeoffserver: CMakeFiles/takeoffserver.dir/rule
 CMakeFiles/takeoffserver.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffserver.dir/build.make CMakeFiles/takeoffserver.dir/clean
 .PHONY : CMakeFiles/takeoffserver.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/takeoffclient.dir
+
+# All Build rule for target.
+CMakeFiles/takeoffclient.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp/CMakeFiles --progress-num=1,2 "Built target takeoffclient"
+.PHONY : CMakeFiles/takeoffclient.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/takeoffclient.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/takeoffclient.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/aryan-naik/Documents/Home/Career/aegis_ws/build/takeoff_action_cpp/CMakeFiles 0
+.PHONY : CMakeFiles/takeoffclient.dir/rule
+
+# Convenience name for target.
+takeoffclient: CMakeFiles/takeoffclient.dir/rule
+.PHONY : takeoffclient
+
+# clean rule for target.
+CMakeFiles/takeoffclient.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/takeoffclient.dir/build.make CMakeFiles/takeoffclient.dir/clean
+.PHONY : CMakeFiles/takeoffclient.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

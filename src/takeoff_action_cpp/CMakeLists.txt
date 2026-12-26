@@ -26,9 +26,12 @@ endif()
 add_executable(takeoffserver src/server.cpp)
 ament_target_dependencies(takeoffserver rclcpp drone_interfaces rclcpp_action)
 
+add_executable(takeoffclient src/client.cpp)
+ament_target_dependencies(takeoffclient rclcpp drone_interfaces rclcpp_action)
+
 install(TARGETS
   takeoffserver
-
+  takeoffclient
   DESTINATION lib/${PROJECT_NAME})
 
 ament_package()

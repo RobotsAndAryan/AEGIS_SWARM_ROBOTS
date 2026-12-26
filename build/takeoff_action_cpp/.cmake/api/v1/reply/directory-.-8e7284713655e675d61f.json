@@ -36,13 +36,13 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 29,
+				"line" : 32,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 34,
+				"line" : 37,
 				"parent" : 0
 			},
 			{
@@ -232,7 +232,7 @@
 				"takeoffserver"
 			],
 			"targetId" : "takeoffserver::@6890427a1f51a3e7e1df",
-			"targetIndex" : 1,
+			"targetIndex" : 2,
 			"type" : "target"
 		},
 		{
@@ -241,6 +241,29 @@
 			"cxxModuleBmiTarget" : 
 			{
 				"id" : "takeoffserver::@6890427a1f51a3e7e1df",
+				"index" : 2
+			},
+			"destination" : "lib/takeoff_action_cpp",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib/takeoff_action_cpp",
+			"paths" : 
+			[
+				"takeoffclient"
+			],
+			"targetId" : "takeoffclient::@6890427a1f51a3e7e1df",
+			"targetIndex" : 1,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "takeoffclient::@6890427a1f51a3e7e1df",
 				"index" : 1
 			},
 			"destination" : "lib/takeoff_action_cpp",

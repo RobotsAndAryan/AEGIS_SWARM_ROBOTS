@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-d071700442e083db9c06.json",
+					"jsonFile" : "directory-.-8e7284713655e675d61f.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.15"
@@ -18,7 +18,8 @@
 					[
 						0,
 						1,
-						2
+						2,
+						3
 					]
 				}
 			],
@@ -35,7 +36,8 @@
 					[
 						0,
 						1,
-						2
+						2,
+						3
 					]
 				}
 			],
@@ -50,8 +52,15 @@
 				},
 				{
 					"directoryIndex" : 0,
+					"id" : "takeoffclient::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-takeoffclient-79c110f0b3cf8de84f5b.json",
+					"name" : "takeoffclient",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
 					"id" : "takeoffserver::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-takeoffserver-442bc996288acd918744.json",
+					"jsonFile" : "target-takeoffserver-6b78c16e1daf78004453.json",
 					"name" : "takeoffserver",
 					"projectIndex" : 0
 				},
